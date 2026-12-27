@@ -1,13 +1,20 @@
 <div align="center">
 
+<br><br>
+
 <a href="https://norfare.com">
-  <img src="assets/observatory.webp" alt="Norfare: a floating observatory above the clouds" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png">
+    <img src="assets/logo-light.png" width="220" alt="Norfare">
+  </picture>
 </a>
 
-# [norfare.com](https://norfare.com)
+<br><br>
 
 Worlds worth exploring.
 
-<sub>Now: <a href="https://norfare.com">Manafish</a>, a solo practice table for your Magic: The Gathering decks.</sub>
+<a href="https://norfare.com">norfare.com ↗</a>
+
+<br>
 
 </div>
