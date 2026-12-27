@@ -1,11 +1,13 @@
-- 👋 Hi, I’m Charles
-- 🕹 I love video games and programming!
-- 👨‍💻 Currently working on iOS projects with Swift!
-- 🕊 Find me on twitter @charlemagne_vi
+<div align="center">
 
-<!---
-CharlemagneVI/CharlemagneVI is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<br>
 
-[![CharlemagneVI's GitHub stats](https://github-readme-stats.vercel.app/api?username=charlemagnevi&count_private=true&show_icons=true&hide_title=true)](https://github.com/anuraghazra/github-readme-stats)
+# [norfare.com](https://norfare.com)
+
+Worlds worth exploring.
+
+<sub>Now: <a href="https://norfare.com">Manafish</a>, a solo practice table for your Magic: The Gathering decks.</sub>
+
+<br>
+
+</div>
