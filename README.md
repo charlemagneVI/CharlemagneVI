@@ -9,8 +9,6 @@
 
 <br><br>
 
-Worlds worth exploring.
-
 <a href="https://norfare.com">norfare.com ↗</a>
 
 </div>
