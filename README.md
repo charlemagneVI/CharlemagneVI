@@ -7,7 +7,7 @@
   </picture>
 </a>
 
-<br><br>
+<br>
 
 <a href="https://norfare.com">norfare.com ↗</a>
 
